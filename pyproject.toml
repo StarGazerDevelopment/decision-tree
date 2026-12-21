@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decision-tree"
+version = "1.0.0"
+description = "Zero-dependency decision tree classifier: Gini splits, depth/min_samples_split pruning, feature importances, JSON persistence, CLI (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+decision-tree = "decision_tree.cli:main"
